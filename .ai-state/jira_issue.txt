@@ -1,0 +1,30 @@
+
+
+---
+**Date:** 2025-09-24 05:29:28
+**Branch:** feature/HMS-1_20250924052856
+---
+
+OPD Ticket Creation
+
+As a receptionist, I want to create OPD tickets for patients so that I can register them quickly.
+
+Non-Functional Requirements
+
+* Must be written in Java 21 using Spring Boot 3.5.*
+* Should follow layered architecture (Controller, Service, Repository).
+* Must use Maven for build.
+* Data should be stored in a Mongodb database.
+* Should provide API documentation using Swagger/OpenAPI.
+* Unit and integration tests must be written using JUnit and Mockito.
+* Must provide Dockerfile for containerization.
+* Should include GitHub Actions CI workflow for build, test, and Docker image creation.
+
+ 
+
+GitHub-URL: [GitHub - msn5566/HMIS|https://github.com/msn5566/HMIS] 
+checkout_branch: main
+Repository-Name: HMIS
+
+package-name: com.hmis
+--- END ---
